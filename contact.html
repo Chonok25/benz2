@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ติดต่อเรา — Luxe Time</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">LUXE<span class="dot">·</span>TIME</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">หน้าแรก</a>
+      <a href="products.html">สินค้า</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+      <a href="contact.html" class="active">ติดต่อ</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-btn" aria-label="ตะกร้าสินค้า">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-badge" data-cart-badge style="display:none">0</span>
+      </a>
+      <button class="nav-toggle" aria-label="เมนู" onclick="document.getElementById('navLinks').classList.toggle('open')">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <div class="eyebrow">ยินดีให้บริการ</div>
+    <h1>ติดต่อเรา</h1>
+    <p>มีคำถามเกี่ยวกับสินค้าหรือคำสั่งซื้อ? ทีมงานของเราพร้อมช่วยเหลือคุณ</p>
+  </div>
+</section>
+
+<main class="container section">
+  <div class="contact-grid">
+    <div class="contact-info-card">
+      <h3>ช่องทางติดต่อ</h3>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <div><small>โทรศัพท์</small>02-123-4567</div>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <div><small>อีเมล</small>hello@luxetime.co</div>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><small>ที่อยู่ร้าน</small>123 ถ.สุขุมวิท กรุงเทพฯ 10110</div>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div><small>เวลาทำการ</small>ทุกวัน 10:00–20:00 น.</div>
+      </div>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="Line">L</a>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h3 style="margin-bottom:18px;">ส่งข้อความถึงเรา</h3>
+      <div class="form-group" id="cfg-name">
+        <label for="cName">ชื่อของคุณ</label>
+        <input type="text" id="cName" placeholder="ชื่อ-นามสกุล">
+        <div class="form-error">กรุณากรอกชื่อ</div>
+      </div>
+      <div class="form-group" id="cfg-email">
+        <label for="cEmail">อีเมล</label>
+        <input type="email" id="cEmail" placeholder="you@email.com">
+        <div class="form-error">กรุณากรอกอีเมลให้ถูกต้อง</div>
+      </div>
+      <div class="form-group" id="cfg-msg">
+        <label for="cMsg">ข้อความ</label>
+        <textarea id="cMsg" rows="5" placeholder="สอบถามเกี่ยวกับสินค้า หรือคำสั่งซื้อของคุณ"></textarea>
+        <div class="form-error">กรุณากรอกข้อความ</div>
+      </div>
+      <button class="btn btn-gold btn-block" id="sendMsgBtn">ส่งข้อความ</button>
+      <div class="form-note" id="sendNote"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">© 2026 Luxe Time. สงวนลิขสิทธิ์ทั้งหมด</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+document.getElementById("sendMsgBtn").addEventListener("click", ()=>{
+  const nameEl = document.getElementById("cName");
+  const emailEl = document.getElementById("cEmail");
+  const msgEl = document.getElementById("cMsg");
+
+  const nameOk = nameEl.value.trim().length >= 2;
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value.trim());
+  const msgOk = msgEl.value.trim().length >= 5;
+
+  document.getElementById("cfg-name").classList.toggle("invalid", !nameOk);
+  document.getElementById("cfg-email").classList.toggle("invalid", !emailOk);
+  document.getElementById("cfg-msg").classList.toggle("invalid", !msgOk);
+
+  if(!nameOk || !emailOk || !msgOk) return;
+
+  document.getElementById("sendNote").textContent = "ขอบคุณค่ะ เราได้รับข้อความของคุณแล้ว ทีมงานจะติดต่อกลับโดยเร็วที่สุด";
+  document.getElementById("sendNote").style.color = "#3F7A57";
+  nameEl.value = ""; emailEl.value = ""; msgEl.value = "";
+});
+</script>
+</body>
+</html>
